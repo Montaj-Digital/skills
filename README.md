@@ -16,15 +16,32 @@ It guides the AI to:
 
 The skill is designed for beginners. It starts with one bounded project, role or business area, then creates a portable folder the user owns.
 
+## Project Scaffold
+
+`project-scaffold/` makes the AI plan a build properly before it writes any code.
+
+It walks through four documents, and stops for your approval after each one:
+
+- `PRD.md`: what you're building, for whom, every feature with user stories and testable acceptance criteria, and what's out of scope
+- `architecture.md`: the tech stack, every file and folder with its purpose, data flow and key decisions
+- `plan.md`: the build in phases, each with tasks tied to files and a way to check it works, plus risks and a definition of done
+- `ai-rules.md`: what the project is and isn't, hard boundaries, coding standards and a decision log for any future AI session
+
+Use it for any new app, tool, integration or automation where you'd otherwise just start coding.
+
+```text
+Use the Project Scaffold skill to plan this build before writing any code.
+```
+
 ## How to use
 
-Copy `second-brain-starter/` into your local skills folder, then invoke it as:
+Copy a skill folder (for example `second-brain-starter/`) into your local skills folder, then invoke it, for example:
 
 ```text
 Use the Second Brain Starter skill to help me build my first AI second brain.
 ```
 
-If your AI tool doesn't support local skills, open `second-brain-starter/SKILL.md` and paste its instructions into a new project or chat.
+If your AI tool doesn't support local skills, open the skill's `SKILL.md` and paste its instructions into a new project or chat.
 
 ## Studio AI (video editing)
 
